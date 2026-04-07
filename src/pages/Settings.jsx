@@ -12,7 +12,8 @@ const Settings = () => {
   });
 
   return (
-    <div className="max-w-6xl mx-auto animate-in fade-in slide-in-from-bottom-6 duration-700 space-y-8">
+    // <div className="max-w-6xl mx-auto animate-in fade-in slide-in-from-bottom-6 duration-700 space-y-8">
+      <div className="max-w-7xl mx-auto px-0 md:px-6 lg:px-10 pb-10 mt-[40px] md:mt-[40px]">
       {/* HEADER SECTION */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>

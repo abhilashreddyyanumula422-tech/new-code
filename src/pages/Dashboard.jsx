@@ -1,3 +1,5 @@
+// 
+
 import React from 'react';
 import { Mail, Phone, Users, BookOpen, Layers, Award } from 'lucide-react';
 
@@ -15,8 +17,9 @@ const Dashboard = () => {
   ];
 
   return (
-    <div className="space-y-8 md:space-y-10 animate-in fade-in duration-500 p-1 md:p-0">
-      
+    // <div className="space-y-8 md:space-y-10 animate-in fade-in duration-500 p-1 md:p-0">
+         <div className="min-h-screen bg-[#F4F7FE] pt-10 lg:pt-20 px-4 md:px-10 pb-20 space-y-10 animate-in fade-in duration-700 font-sans">
+       
       {/* 1. TOP STATS SECTION */}
       <section>
         <h2 className="text-[10px] md:text-sm font-black uppercase tracking-[0.2em] text-slate-400 mb-4 md:mb-6">System Overview</h2>
